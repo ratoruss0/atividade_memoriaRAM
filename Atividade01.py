@@ -1,4 +1,7 @@
-# Monitor simples de memória RAM
+#Atividade01: Monitor simples de memória RAM
+#Professor: Felipe
+#Aluna: Eduarda Zahara
+#Curso: CST em Análise e Desenvolvimento de Sistemas
 
 import psutil
 import time
@@ -6,9 +9,9 @@ import time
 while True:
     memoria = psutil.virtual_memory()
 
-    total = memoria.total / (1024 ** 2)      # MB
-    usada = memoria.used / (1024 ** 2)       # MB
-    livre = memoria.available / (1024 ** 2)  # MB
+    total = memoria.total / (1024 ** 2)
+    usada = memoria.used / (1024 ** 2)
+    livre = memoria.available / (1024 ** 2)
     porcentagem_livre = memoria.available / memoria.total * 100
 
     print("\n=== Monitor de Memória RAM ===")
